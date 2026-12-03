@@ -1,0 +1,11 @@
+html, body { font-family: system-ui; }
+
+img { max-width: 100%; display: block; }
+
+html, body { margin:0; }
+
+iframe.figmaEmbed {
+	width: 100%;
+	aspect-ratio: 16 / 9;	/* match the frame, e.g. 1440 / 810 */
+	border: 0;
+}
