@@ -4,6 +4,9 @@ img { max-width: 100%; display: block; }
 
 html, body { margin:0; }
 
+body { padding: 1rem; }
+
+
 html, body { background: #000; color: #fff; }
 a { color: inherit; }
 
@@ -17,3 +20,24 @@ iframe.figmaEmbed {
 	aspect-ratio: 16 / 9;	/* match the frame, e.g. 1440 / 810 */
 	border: 0;
 }
+
+:root{
+	--itemSize: 8rem;
+}
+
+.gallery {
+	display: grid;
+	gap: 1rem;
+	grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(var(--itemSize), 100%), 1fr));
+	grid-auto-rows: 1fr;
+}
+
+.gallery * { margin:0; padding:0; }
+.gallery figure { width: 100%; }
+.gallery figure img { width: 100%; }
+.gallery a { text-decoration: none; }
+.gallery figcaption { font-size: 1.5rem; }
+
+/* a.item { outline: 1px solid #F1357A; outline-offset: 4px; }
+a.item figure { outline: 1px solid #357AF1; outline-offset: 2px; } */
